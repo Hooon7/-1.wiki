@@ -158,6 +158,8 @@ AI는 매우 유용하지만 오류와 문제 발생 시 사람이 결과를 확
 
 알테어 8800 - https://commons.wikimedia.org/wiki/File:Altair_8800_Computer.jpg 
 
-애플II - https://commons.wikimedia.org/wiki/File:Apple_II_at_Mus%C3%A9e_Bolo.jpg IBM PC - https://commons.wikimedia.org/wiki/File:IBM_PC_XT_color.jpg 
+애플II - https://commons.wikimedia.org/wiki/File:Apple_II_at_Mus%C3%A9e_Bolo.jpg 
+
+IBM PC - https://commons.wikimedia.org/wiki/File:IBM_PC_XT_color.jpg 
 
 아파넷 - https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png
