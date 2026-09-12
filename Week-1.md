@@ -22,7 +22,9 @@
 <img width="960" height="526" alt="Arts_et_Metiers_Pascaline_dsc03869" src="https://github.com/user-attachments/assets/8f16f30d-497a-4888-86b7-767af5710d15" />
 <img width="960" height="640" alt="960px-Rechenmaschine_von_Leibniz_(Nachbau)_07" src="https://github.com/user-attachments/assets/11a70bae-1860-4120-8d87-0b2f0946d4f0" />
 
-Pascaline 톱니바퀴를 이용한 덧셈·뺄셈                                      Leibniz Calculator 단계식 드럼을 이용한 사칙연산
+Pascaline 톱니바퀴를 이용한 덧셈·뺄셈                                
+
+Leibniz Calculator 단계식 드럼을 이용한 사칙연산
 
 
 
