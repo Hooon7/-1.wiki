@@ -22,16 +22,16 @@
 <img width="960" height="526" alt="Arts_et_Metiers_Pascaline_dsc03869" src="https://github.com/user-attachments/assets/8f16f30d-497a-4888-86b7-767af5710d15" />
 <img width="960" height="640" alt="960px-Rechenmaschine_von_Leibniz_(Nachbau)_07" src="https://github.com/user-attachments/assets/11a70bae-1860-4120-8d87-0b2f0946d4f0" />
 
-Pascaline 톱니바퀴를 이용한 덧셈·뺄셈                                
+파스칼린 - 톱니바퀴를 이용한 덧셈·뺄셈                                
 
-Leibniz Calculator 단계식 드럼을 이용한 사칙연산
+라이프니츠 계산기 - 단계식 드럼을 이용한 사칙연산
 
 
 
 
 - 파스칼린: 톱니바퀴를 이용해 덧셈과 뺄셈을 수행한 계산기이다.
 - 자리 올림: `9 + 1 = 10`처럼 일의 자리에서 넘친 값을 십의 자리로 보내는 원리이다.
-- 라이프니츠의 계산기: 단계식 드럼을 이용해 사칙연산을 수행했다.
+- 라이프니츠 계산기: 단계식 드럼을 이용해 사칙연산을 수행했다.
 
 기계식 계산기는 사람의 계산을 기계의 움직임으로 바꿨다는 점에서 의미가 있다. 
 다만 손으로 조작해야 했고, 기계적 오차가 생길 수 있었으며, 
