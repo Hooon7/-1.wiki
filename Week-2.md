@@ -1,10 +1,14 @@
 컴퓨터개론 2주차 과제
 
+<img width="1536" height="1024" alt="ChatGPT Image 2026년 9월 20일 오전 12_53_01" src="https://github.com/user-attachments/assets/fb740ea0-5f6f-4204-8d39-8afdd193c527" />
 
+▲ ChatGPT로 생성된 이미지입니다
 
 1. 하드웨어 구조와 CPU
 
+<img width="1536" height="1024" alt="ChatGPT Image 2026년 9월 20일 오전 12_57_22 (1)" src="https://github.com/user-attachments/assets/ddaf5c32-a8db-4c63-9f8e-6bfa4f8d3a15" />
 
+▲ ChatGPT로 생성된 이미지입니다
 
 1-1. 컴퓨터 하드웨어의 전체 구조
 
@@ -62,6 +66,9 @@ CPU의 성능은 단순히 클록 속도만으로 결정되지 않는다. 클록
 
 2. 메모리와 기억장치 계층
 
+<img width="1536" height="1024" alt="ChatGPT Image 2026년 9월 20일 오전 12_57_22 (2)" src="https://github.com/user-attachments/assets/306674af-c803-46c2-86c6-aa09c78aa58e" />
+
+▲ ChatGPT로 생성된 이미지입니다
 
 2-1. 메모리는 왜 필요한가
 
@@ -118,6 +125,9 @@ CPU에 가까울수록 속도는 빠르지만 용량이 작고 가격이 비싼 
 
 3. 저장·입출력장치와 사양 선택
 
+<img width="1536" height="1024" alt="ChatGPT Image 2026년 9월 20일 오전 12_57_23 (3)" src="https://github.com/user-attachments/assets/5d330e45-d717-434a-a585-b9bee78a38ae" />
+
+▲ ChatGPT로 생성된 이미지입니다
 
 3-1. 저장장치의 역할
 
