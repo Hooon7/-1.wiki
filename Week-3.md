@@ -6,6 +6,7 @@
 ---
 
 <img width="900" height="300" alt="1_이진수와_문자표현_그림" src="https://github.com/user-attachments/assets/b03bb662-04f5-4475-91db-451a680e6b89" />
+▲ Claude로 생성된 이미지입니다
 
 ### 1-1. 디지털 데이터와 이진수
 
@@ -30,6 +31,7 @@
 ---
 
 <img width="900" height="270" alt="2_이미지와_소리의_디지털표현_그림" src="https://github.com/user-attachments/assets/5471c6b8-0d67-4bad-8595-2207806daafb" />
+▲ Claude로 생성된 이미지입니다
 
 ### 2-1. 픽셀과 디지털 이미지
 
@@ -54,6 +56,7 @@
 ---
 
 <img width="900" height="300" alt="3_영상압축과_형식선택_그림" src="https://github.com/user-attachments/assets/3c7e5ca3-0f30-4292-a02b-6139fe38d8a8" />
+▲ Claude로 생성된 이미지입니다
 
 ### 3-1. 디지털 영상의 원리
 
