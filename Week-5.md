@@ -2,6 +2,7 @@
 
 ## 1. 알고리즘의 이해
 <img width="1200" height="675" alt="01_algorithm_understanding" src="https://github.com/user-attachments/assets/b4902e96-b6ea-452d-9c9e-9c475737bd53" />
+▲ Claude로 생성한 이미지입니다  
 
 ### 1-1. 알고리즘이란 무엇인가
 
@@ -31,6 +32,8 @@
 
 ## 2. 알고리즘의 기본 구조
 <img width="1200" height="675" alt="02_algorithm_structures" src="https://github.com/user-attachments/assets/c067a950-bdf1-40cd-bffa-deb5c0a56a33" />
+▲ Claude로 생성한 이미지입니다  
+
 
 ### 2-1. 순차 구조
 
@@ -54,6 +57,7 @@
 
 ## 3. 문제 해결과 알고리즘 분석
 <img width="1200" height="675" alt="03_problem_solving_analysis" src="https://github.com/user-attachments/assets/c5cc0f2b-64d3-4782-b040-1c68310c8680" />
+▲ Claude로 생성한 이미지입니다  
 
 ### 3-1. 문제 분해와 패턴 찾기
 
