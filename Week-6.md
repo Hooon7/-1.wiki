@@ -1,10 +1,10 @@
 # 컴퓨터개론 6주차 강의 내용 정리
+<img width="1200" height="675" alt="00_cover_network" src="https://github.com/user-attachments/assets/1585e792-935a-40b9-a81d-62e5e0904773" />    
 
 ## 1. 네트워크의 이해
-<img width="1200" height="675" alt="00_cover_network" src="https://github.com/user-attachments/assets/1585e792-935a-40b9-a81d-62e5e0904773" />  
+<img width="1200" height="675" alt="01_network_understanding" src="https://github.com/user-attachments/assets/6caa39e7-ecb9-4674-841e-65136e0bb7e2" />  
 
 ### 1-1. 네트워크란 무엇인가
-<img width="1200" height="675" alt="01_network_understanding" src="https://github.com/user-attachments/assets/6caa39e7-ecb9-4674-841e-65136e0bb7e2" />  
 
 네트워크는 정보를 주고받기 위해 연결된 기기들의 집합이다. 컴퓨터나 스마트폰처럼 데이터를 주고받는 기기뿐만 아니라, 데이터를 전달하는 유선·무선 매체, 통신 규칙인 프로토콜, 연결을 돕는 네트워크 장비도 필요하다.
 
