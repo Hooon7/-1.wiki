@@ -1,6 +1,7 @@
 # 컴퓨터개론 11주차 강의 내용 정리
 
 ## 1. 생성형 AI의 기초
+<img width="900" height="410" alt="11주차_1_생성형AI의_기초" src="https://github.com/user-attachments/assets/6093c3e3-be1b-4893-8f05-6f26ec234472" />
 
 ### 1-1. 생성형 AI란 무엇인가
 
@@ -44,6 +45,7 @@
 따라서 AI 서비스의 결과는 모델의 성능뿐 아니라 입력 정보, 시스템 설정, 외부 도구의 활용 여부에도 영향을 받는다.
 
 ## 2. 언어 모델의 작동 원리
+<img width="900" height="390" alt="11주차_2_언어모델의_작동원리" src="https://github.com/user-attachments/assets/3e47768a-ce50-4859-8591-04b0f6ef0e17" />
 
 ### 2-1. 토큰과 토큰화
 
@@ -84,6 +86,7 @@
 따라서 문맥창, 대화 기록, 외부 저장 정보는 서로 구분할 필요가 있다. AI가 이전 대화를 모두 자동으로 기억하는 것은 아니며, 개인 정보나 기억 설정은 서비스의 관련 기능을 통해 확인하고 관리해야 한다.
 
 ## 3. 생성형 AI의 활용과 검증
+<img width="900" height="410" alt="11주차_3_생성형AI의_활용과_검증" src="https://github.com/user-attachments/assets/ed8cfa64-47d3-4acb-9cc6-feba626aabe1" />
 
 ### 3-1. 확률과 샘플링
 
