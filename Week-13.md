@@ -1,6 +1,8 @@
 # 컴퓨터개론 13주차 강의 내용 정리
 
 ## 1. AI 오류와 환각
+<img width="900" height="410" alt="13주차_1_AI_오류와_환각" src="https://github.com/user-attachments/assets/3a2e122c-f7e2-4a55-87d5-c71977ce9dc1" />
+
 
 ### 1-1. AI 오류와 환각
 
@@ -47,6 +49,7 @@ AI 답변의 오류를 확인하려면 질문을 구체적으로 나누고 근�
 이러한 질문을 통해 오류를 발견할 수 있지만, AI가 스스로 자신의 답변을 검토한 결과도 틀릴 수 있으므로 외부 자료를 통한 확인이 필요하다.
 
 ## 2. 출처와 근거 검증
+<img width="900" height="410" alt="13주차_2_출처와_근거검증" src="https://github.com/user-attachments/assets/477876cf-2633-4bcc-b8d4-47735af3bdfd" />
 
 ### 2-1. 신뢰할 수 있는 출처
 
@@ -87,6 +90,7 @@ AI 답변의 오류를 확인하려면 질문을 구체적으로 나누고 근�
 확인되지 않은 이미지나 영상은 사실처럼 공유하지 않는 것이 중요하다.
 
 ## 3. 편향과 허위정보
+<img width="900" height="385" alt="13주차_3_편향과_허위정보" src="https://github.com/user-attachments/assets/a5bc79a1-fe68-4814-b62b-df8106a8e728" />
 
 ### 3-1. 데이터와 AI 편향
 
